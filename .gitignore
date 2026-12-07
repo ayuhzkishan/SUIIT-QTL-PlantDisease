@@ -9,3 +9,9 @@ venv/
 ENV/
 .idea/
 .vscode/
+agents/
+humanize.md
+data/*
+!data/.gitkeep
+*.pth
+~$*.docx

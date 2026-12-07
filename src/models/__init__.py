@@ -1,7 +1,17 @@
 """
 src/models/__init__.py
 """
-from .hybrid_model import HybridQTLModel
-from .classical_model import ClassicalBaselineModel
+from .classical_model import (
+    ClassicalBaselineModel,
+    ClassicalBottleneckModel,
+    LinearBottleneckModel,
+)
+from .hybrid_model import HybridQTLModel, UnentangledHybridQTLModel
 
-__all__ = ["HybridQTLModel", "ClassicalBaselineModel"]
+__all__ = [
+    "HybridQTLModel",
+    "UnentangledHybridQTLModel",
+    "ClassicalBaselineModel",
+    "LinearBottleneckModel",
+    "ClassicalBottleneckModel",
+]

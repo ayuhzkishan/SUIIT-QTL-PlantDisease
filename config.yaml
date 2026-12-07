@@ -9,6 +9,17 @@ dataset:
     - "Tomato___healthy"
     - "Tomato___Early_blight"
     - "Tomato___Late_blight"
+  # Optional harder 10-class Tomato stress regime (uncomment to avoid 3-class ceiling):
+  #   - "Tomato___Bacterial_spot"
+  #   - "Tomato___Early_blight"
+  #   - "Tomato___Late_blight"
+  #   - "Tomato___Leaf_Mold"
+  #   - "Tomato___Septoria_leaf_spot"
+  #   - "Tomato___Spider_mites Two-spotted_spider_mite"
+  #   - "Tomato___Target_Spot"
+  #   - "Tomato___Tomato_Yellow_Leaf_Curl_Virus"
+  #   - "Tomato___Tomato_mosaic_virus"
+  #   - "Tomato___healthy"
   image_size: 224                    # center-crop target
   resize: 256                        # resize before center-crop
   mean: [0.485, 0.456, 0.406]        # ImageNet normalisation
@@ -16,7 +27,8 @@ dataset:
   train_split: 0.80
   val_split:   0.10
   test_split:  0.10
-  random_seed: 42
+  train_fraction: 1.0                # set < 1.0 (e.g. 0.10) for low-data regimes
+  random_seed: 42                    # fixed stratified split seed
 
 # ── Training ─────────────────────────────────────────────────────────────────
 training:
@@ -25,15 +37,18 @@ training:
   learning_rate: 1.0e-3
   lr_step_size: 10                   # StepLR: decay every N epochs
   lr_gamma: 0.5                      # StepLR: multiply LR by this
-  early_stop_patience: 5             # stop if val_loss doesn't improve
+  early_stop_patience: 5             # stop if val_loss doesn't improve >= min_delta
+  early_stop_min_delta: 1.0e-4       # synchronized threshold for EarlyStopping & checkpointing
+  use_class_weights: true            # balanced inverse-frequency weights
   num_workers: 2                     # DataLoader workers (0 for Colab safety)
   pin_memory: true                   # set false on CPU-only
 
 # ── Quantum Circuit ───────────────────────────────────────────────────────────
 quantum:
   n_qubits: 4
-  n_layers: 2                        # StronglyEntanglingLayers depth
-  device: "default.qubit"            # PennyLane simulator
+  n_layers: 2                        # StronglyEntanglingLayers / Rot layer depth
+  device: "default.qubit"            # or "lightning.qubit" with diff_method="adjoint" for fast sweeps
+  diff_method: "parameter-shift"     # hardware-compatible exact gradient
 
 # ── Model ─────────────────────────────────────────────────────────────────────
 model:

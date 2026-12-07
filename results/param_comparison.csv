@@ -1,0 +1,6 @@
+model,trainable_params,frozen_params,total_params
+classical,1539,11176512,11178051
+linear_bottleneck,2067,11176512,11178579
+bottleneck,2087,11176512,11178599
+unentangled,2091,11176512,11178603
+hybrid,2091,11176512,11178603

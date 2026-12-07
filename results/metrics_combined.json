@@ -1,0 +1,256 @@
+{
+  "classical": {
+    "accuracy": 94.89,
+    "macro_precision": 0.9391,
+    "macro_recall": 0.9468,
+    "macro_f1": 0.9426,
+    "per_class": {
+      "Tomato___Early_blight": {
+        "precision": 0.8679,
+        "recall": 0.92,
+        "f1": 0.8932,
+        "support": 100
+      },
+      "Tomato___Late_blight": {
+        "precision": 0.962,
+        "recall": 0.9267,
+        "f1": 0.944,
+        "support": 191
+      },
+      "Tomato___healthy": {
+        "precision": 0.9875,
+        "recall": 0.9937,
+        "f1": 0.9906,
+        "support": 159
+      }
+    },
+    "parameters": {
+      "total": 11178051,
+      "trainable": 1539,
+      "frozen": 11176512
+    },
+    "best_epoch": 27,
+    "best_val_loss": 0.1585,
+    "split_seed": 42,
+    "model_seed": 42,
+    "training_time_sec": 949.11
+  },
+  "linear_bottleneck": {
+    "accuracy": 96.0,
+    "macro_precision": 0.955,
+    "macro_recall": 0.9536,
+    "macro_f1": 0.9543,
+    "per_class": {
+      "Tomato___Early_blight": {
+        "precision": 0.9192,
+        "recall": 0.91,
+        "f1": 0.9146,
+        "support": 100
+      },
+      "Tomato___Late_blight": {
+        "precision": 0.9583,
+        "recall": 0.9634,
+        "f1": 0.9608,
+        "support": 191
+      },
+      "Tomato___healthy": {
+        "precision": 0.9874,
+        "recall": 0.9874,
+        "f1": 0.9874,
+        "support": 159
+      }
+    },
+    "parameters": {
+      "total": 11178579,
+      "trainable": 2067,
+      "frozen": 11176512
+    },
+    "best_epoch": 27,
+    "best_val_loss": 0.1436,
+    "split_seed": 42,
+    "model_seed": 42,
+    "training_time_sec": 321.99
+  },
+  "bottleneck": {
+    "accuracy": 95.11,
+    "macro_precision": 0.9448,
+    "macro_recall": 0.9443,
+    "macro_f1": 0.9445,
+    "per_class": {
+      "Tomato___Early_blight": {
+        "precision": 0.8911,
+        "recall": 0.9,
+        "f1": 0.8955,
+        "support": 100
+      },
+      "Tomato___Late_blight": {
+        "precision": 0.9433,
+        "recall": 0.9581,
+        "f1": 0.9506,
+        "support": 191
+      },
+      "Tomato___healthy": {
+        "precision": 1.0,
+        "recall": 0.9748,
+        "f1": 0.9873,
+        "support": 159
+      }
+    },
+    "parameters": {
+      "total": 11178599,
+      "trainable": 2087,
+      "frozen": 11176512
+    },
+    "best_epoch": 27,
+    "best_val_loss": 0.1439,
+    "split_seed": 42,
+    "model_seed": 42,
+    "training_time_sec": 333.99
+  },
+  "unentangled": {
+    "accuracy": 93.78,
+    "macro_precision": 0.9281,
+    "macro_recall": 0.9347,
+    "macro_f1": 0.9309,
+    "per_class": {
+      "Tomato___Early_blight": {
+        "precision": 0.8426,
+        "recall": 0.91,
+        "f1": 0.875,
+        "support": 100
+      },
+      "Tomato___Late_blight": {
+        "precision": 0.9418,
+        "recall": 0.9319,
+        "f1": 0.9368,
+        "support": 191
+      },
+      "Tomato___healthy": {
+        "precision": 1.0,
+        "recall": 0.9623,
+        "f1": 0.9808,
+        "support": 159
+      }
+    },
+    "parameters": {
+      "total": 11178603,
+      "trainable": 2091,
+      "frozen": 11176512
+    },
+    "best_epoch": 25,
+    "best_val_loss": 0.145,
+    "split_seed": 42,
+    "model_seed": 42,
+    "training_time_sec": 401.78
+  },
+  "hybrid": {
+    "accuracy": 93.33,
+    "macro_precision": 0.9411,
+    "macro_recall": 0.9154,
+    "macro_f1": 0.9257,
+    "per_class": {
+      "Tomato___Early_blight": {
+        "precision": 0.9419,
+        "recall": 0.81,
+        "f1": 0.871,
+        "support": 100
+      },
+      "Tomato___Late_blight": {
+        "precision": 0.8815,
+        "recall": 0.9738,
+        "f1": 0.9254,
+        "support": 191
+      },
+      "Tomato___healthy": {
+        "precision": 1.0,
+        "recall": 0.9623,
+        "f1": 0.9808,
+        "support": 159
+      }
+    },
+    "parameters": {
+      "total": 11178603,
+      "trainable": 2091,
+      "frozen": 11176512
+    },
+    "best_epoch": 25,
+    "best_val_loss": 0.1998,
+    "split_seed": 42,
+    "model_seed": 42,
+    "training_time_sec": 402.97
+  },
+  "statistical_tests": {
+    "classical_vs_linear_bottleneck": {
+      "n_a_only": 3,
+      "n_b_only": 8,
+      "chi2_corrected": 1.4545,
+      "exact_p_value": 0.226562,
+      "p_holm_all": 1.0
+    },
+    "classical_vs_bottleneck": {
+      "n_a_only": 7,
+      "n_b_only": 8,
+      "chi2_corrected": 0.0,
+      "exact_p_value": 1.0,
+      "p_holm_all": 1.0
+    },
+    "classical_vs_unentangled": {
+      "n_a_only": 14,
+      "n_b_only": 9,
+      "chi2_corrected": 0.6957,
+      "exact_p_value": 0.404873,
+      "p_holm_all": 1.0
+    },
+    "classical_vs_hybrid": {
+      "n_a_only": 18,
+      "n_b_only": 11,
+      "chi2_corrected": 1.2414,
+      "exact_p_value": 0.264931,
+      "p_holm_all": 1.0
+    },
+    "linear_bottleneck_vs_bottleneck": {
+      "n_a_only": 8,
+      "n_b_only": 4,
+      "chi2_corrected": 0.75,
+      "exact_p_value": 0.387695,
+      "p_holm_all": 1.0
+    },
+    "linear_bottleneck_vs_unentangled": {
+      "n_a_only": 17,
+      "n_b_only": 7,
+      "chi2_corrected": 3.375,
+      "exact_p_value": 0.063915,
+      "p_holm_all": 0.575235
+    },
+    "linear_bottleneck_vs_hybrid": {
+      "n_a_only": 18,
+      "n_b_only": 6,
+      "chi2_corrected": 5.0417,
+      "exact_p_value": 0.022656,
+      "p_holm_all": 0.22656
+    },
+    "bottleneck_vs_unentangled": {
+      "n_a_only": 16,
+      "n_b_only": 10,
+      "chi2_corrected": 0.9615,
+      "exact_p_value": 0.32694,
+      "p_holm_all": 1.0
+    },
+    "bottleneck_vs_hybrid": {
+      "n_a_only": 14,
+      "n_b_only": 6,
+      "chi2_corrected": 2.45,
+      "exact_p_value": 0.115318,
+      "p_holm_all": 0.922544,
+      "p_holm_confirmatory": 0.230636
+    },
+    "unentangled_vs_hybrid": {
+      "n_a_only": 16,
+      "n_b_only": 14,
+      "chi2_corrected": 0.0333,
+      "exact_p_value": 0.855536,
+      "p_holm_all": 1.0,
+      "p_holm_confirmatory": 0.855536
+    }
+  }
+}

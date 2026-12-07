@@ -1,0 +1,36 @@
+{
+  "accuracy": 94.89,
+  "macro_precision": 0.9391,
+  "macro_recall": 0.9468,
+  "macro_f1": 0.9426,
+  "per_class": {
+    "Tomato___Early_blight": {
+      "precision": 0.8679,
+      "recall": 0.92,
+      "f1": 0.8932,
+      "support": 100
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.962,
+      "recall": 0.9267,
+      "f1": 0.944,
+      "support": 191
+    },
+    "Tomato___healthy": {
+      "precision": 0.9875,
+      "recall": 0.9937,
+      "f1": 0.9906,
+      "support": 159
+    }
+  },
+  "parameters": {
+    "total": 11178051,
+    "trainable": 1539,
+    "frozen": 11176512
+  },
+  "best_epoch": 27,
+  "best_val_loss": 0.1585,
+  "split_seed": 42,
+  "model_seed": 42,
+  "training_time_sec": 949.11
+}
